@@ -1,0 +1,23 @@
+settings:
+  movement-treshold: 0.3
+  particle-interval: 1
+  session-timeout-seconds: 30
+upgrades:
+  slots:
+    0: 2
+    1: 3
+    2: 4
+    3: 5
+    4: 6
+  wait:
+    0: 10
+    1: 8
+    2: 6
+    3: 4
+    4: 2
+  cooldown:
+    0: 120
+    1: 90
+    2: 60
+    3: 45
+    4: 30

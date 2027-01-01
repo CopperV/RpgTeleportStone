@@ -1,0 +1,12 @@
+name: RpgTeleportStone
+version: '${version}'
+
+main: me.vark123.dsrpg.rpgTeleportStone.RpgTeleportStone
+api-version: '26.2'
+load: POSTWORLD
+
+depend:
+  - RpgCore
+  - MythicMobs
+
+authors: [ Vark123 ]

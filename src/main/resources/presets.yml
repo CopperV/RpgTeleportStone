@@ -1,0 +1,8 @@
+default:
+  slots-level: 0
+  wait-level: 0
+  cooldown-level: 0
+vip:
+  slots-level: 2
+  wait-level: 1
+  cooldown-level: 1
