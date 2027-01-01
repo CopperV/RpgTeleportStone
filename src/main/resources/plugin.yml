@@ -10,3 +10,7 @@ depend:
   - MythicMobs
 
 authors: [ Vark123 ]
+
+commands:
+  teleportstone:
+    aliases: [ts, tstone]
